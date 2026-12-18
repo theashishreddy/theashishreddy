@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="./ashish_reddy_github_social_preview.jpg"
+    alt="Ashish Reddy - Software Engineer | AI/ML Enthusiast | SDET"
+    width="100%"
+  />
+</p>
+
 # 👋 Hi, I'm Ashish Reddy
 
 ### Software Engineer | AI/ML Enthusiast | SDET
